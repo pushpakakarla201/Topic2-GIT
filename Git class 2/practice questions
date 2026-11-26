@@ -1,0 +1,84 @@
+1. Git Repository and Daily Work Scenarios
+1. You joined a company as a DevOps engineer. Your manager assigned you an existing project. How will you check whether the project is already initialized as a Git repository?
+
+2. You created a new project called ecommerce. How will you initialize Git and start tracking the project?
+
+3. You created five files, but Git is showing all five as untracked. Your manager asks you to track only three files. How will you do it?
+
+4. You staged 10 files, but your manager wants only 6 files in the current commit. How will you exclude the remaining 4 files?
+
+5. You committed your code, but your manager asks who made the commit and when it was created. How will you find this information?
+
+6. Your team wants every commit to display the correct developer name and email. How will you configure Git?
+2. Working Directory, Staging Area and Local Repository
+7. You modified index.html, but you are not ready to commit it. Where is the change currently stored?
+
+8. You executed git add . accidentally. Now all files are in the staging area. How will you move them back to the working directory without deleting the changes?
+
+9. You modified three files, but you want to commit only one file. How will you perform this task?
+
+10. You staged a file and then modified it again before committing. How will you identify the staged and unstaged changes?
+
+11. Your manager asks you to explain the difference between the working directory, staging area and local repository using a real-time example. How will you explain it?
+3. Git Commit and History Scenarios
+12. You committed your code with the message test. Your manager wants meaningful commit messages. How will you check the previous commit messages?
+
+13. You made 15 commits during development. Your manager wants to see the complete commit history. Which command will you use?
+
+14. You want to see only the latest three commits. How will you display them?
+
+15. A developer says they committed their changes, but the code is not appearing in the latest commit. How will you investigate the issue?
+
+16. Your team wants to identify which developer made a particular commit. How will you check the author information?
+4. Git Reset – Real-Time Company Scenarios
+17. A developer committed incorrect code. The commit has not been shared with anyone. Your manager asks you to remove the latest commit and its changes. What will you do?
+
+18. You committed code, but you want to remove the commit while keeping all the changes staged for another commit. How will you do it?
+
+19. Your project has 10 commits. The latest three commits are incorrect. Your manager asks you to remove those three commits. Which command will you use?
+
+20. You accidentally executed git reset --hard HEAD~1. Your latest commit and code changes disappeared. Your manager asks you to recover them. How will you proceed?
+
+21. You used git reset --soft HEAD~1. Your manager asks whether the code changes are lost or preserved. What will you answer?
+
+22. You have two developers' commits. The third developer's latest commit is incorrect. How will you remove only the latest commit and move HEAD to the previous commit?
+5. Git Reflog and Cherry-Pick Scenarios
+23. You deleted a commit using hard reset. You don't remember its commit ID. How will you find it?
+
+24. Your manager asks you to recover a deleted commit from yesterday. You know the commit message but not the commit ID. How will you identify and recover it?
+
+25. You accidentally deleted a commit, but other commits are still available. How will you bring back the deleted commit's changes?
+
+26. You recovered the commit ID using git reflog. What command will you use to apply that commit again?
+
+27. A developer accidentally reset the wrong commit. How will you investigate the previous HEAD movements?
+6. Git Untracking and Restore Scenarios
+28. Your project contains a file named credentials.txt. It was already committed, but your manager wants Git to stop tracking it while keeping it on the server. What will you do?
+
+29. A developer added a file to .gitignore, but Git is still tracking it. Why is this happening, and how will you fix it?
+
+30. You accidentally staged config.txt. Your manager says not to include it in the next commit. How will you unstage it?
+
+31. You deleted a tracked file using the Linux rm command. Your manager wants the file restored. How will you recover it?
+
+32. You deleted a file that was never staged or committed. Can Git recover it? Explain your answer.
+7. Git Revert – Real-Time Company Scenarios
+33. Your company application has 10 commits. Commit 5 introduced a serious bug, but commits 6–10 contain important changes. Your manager wants only Commit 5's changes reversed. What will you do?
+
+34. A developer pushed an incorrect commit to a shared repository. Your manager says not to remove or rewrite the existing history. How will you undo the changes?
+
+35. Your team wants to reverse a particular commit but keep the original commit visible in the history. Which Git command will you use?
+
+36. You are asked to explain why git revert is preferred over git reset when undoing changes already shared with a team. What will you say?
+8. Advanced Combined Scenarios
+37. A developer committed incorrect code and then accidentally deleted the commit using hard reset. The manager now wants the code back. Explain the complete recovery process.
+
+38. Your team accidentally committed a sensitive configuration file. You must stop tracking it, retain the local file, and prevent it from being tracked again. What steps will you follow?
+
+39. You deleted an important HTML file from the server. The file was previously committed to Git. Explain how you will restore it and verify the result.
+
+40. You have five commits. The second commit contains incorrect changes, but the remaining commits are important. Explain how you will reverse only the second commit.
+
+41. You staged 10 files, committed 5 files, and forgot to commit the remaining 5. Your manager asks you to identify which files are still pending. How will you check?
+
+42. Your manager asks you to remove the latest commit but preserve its changes, correct the code, and commit it again. Explain the complete process.

@@ -1,0 +1,85 @@
+Git – Scenario-Based Interview Questions
+These questions are based on the Git topics covered in your class, from basic Git commands to real-time developer situations.
+Level 1: Basic Git Scenarios
+1. You created a new project folder called mycode. How will you convert it into a Git repository?
+
+2. You created a file named devops.txt. How will you check whether Git is tracking this file or not?
+
+3. You created three files: file1, file2, and file3. How will you add all three files to the staging area?
+
+4. You modified an existing file. How will you move the latest changes into the staging area?
+
+5. You staged a file successfully. How will you save the changes permanently in your local repository?
+
+6. You committed your changes, but now you want to check the commit history. Which command will you use?
+
+7. You have many commits, but you want to see only the last three commits. How will you do it?
+
+8. You want to see what changes were made in a particular commit. How will you check them?
+Level 2: Real-Time Git Scenarios
+9. You created five files, but you want to stage only two files. Which command will you use?
+
+10. You accidentally staged the wrong file. How will you remove it from the staging area without deleting the file?
+
+11. You modified a file but forgot to stage it. You directly tried to commit. What will happen, and how will you fix it?
+
+12. You committed your changes with the wrong commit message. How will you correct the latest commit message?
+
+13. You want to ignore .env files because they contain database credentials. How will you configure Git to ignore them?
+
+14. You already committed a .env file. Later, you added .env to .gitignore, but Git is still tracking it. Why? How will you stop tracking it?
+
+15. You want to check who made a commit, when it was made, and what message was provided. Which command will you use?
+
+16. You want to configure your name and email so that your future commits show your details instead of root. How will you do it?
+Level 3: Workplace Scenarios
+17. A developer created a new file and committed it. Another developer modified the same file. How can both developers manage their changes using Git?
+
+18. You completed your changes and committed them. Later, you discovered that the changes introduced a problem. What Git options can help you recover?
+
+19. You have modified three files, but you want to commit only one file. How will you do it?
+
+20. Your working directory contains modified files, staged files, and untracked files. How will you identify each category?
+
+21. You want to check whether your working directory is clean before starting a new task. Which command will you use?
+
+22. You initialized Git in the wrong directory. How will you identify the repository and correct the mistake?
+
+23. You committed changes yesterday. Today, you modified the same file again. Will the old commit automatically contain today's changes? Explain.
+Level 4: Challenging Scenarios
+24. You ran git add . but accidentally staged a file containing sensitive information. How will you remove it from staging before committing?
+
+25. You deleted a file from your working directory. How will you check Git's status and understand what happened?
+
+26. You want to create a commit containing all your latest project changes. Explain the complete command sequence.
+
+27. You have 20 commits in your repository. You want to see only commit IDs and messages in a compact format. Which command will you use?
+
+28. You want to see the differences between your modified file and the last committed version. Which command will help?
+
+29. You committed files before configuring your Git username and email. The commit shows root as the author. Will changing the configuration update the old commit automatically?
+
+30. Your .gitignore file contains .env, but the .env file is still appearing in Git status. What could be the reason?
+
+Practical Interview Task
+Hands-on practice
+Scenario: You joined a company as a DevOps engineer. Your manager asked you to create a Git repository and track a project.
+
+Perform the following tasks in Linux:
+Step	Task
+1	Install Git
+2	Verify Git installation
+3	Configure username and email
+4	Create a project directory named DevOps
+5	Initialize a Git repository
+6	Create three files: linux.txt, docker.txt, aws.txt
+7	Check Git status
+8	Stage all three files
+9	Commit with message First commit
+10	Modify linux.txt
+11	Stage and commit the changes
+12	Check commit history
+13	Display the latest commit details
+14	Create a .gitignore file
+15	Add .env to .gitignore
+16	Check the final Git status
